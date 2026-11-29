@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "e440546efb92eb6b",
+        "id": "65b205d40cf5e011",
         "type": "tabs",
         "children": [
           {
-            "id": "1c3c851f4fbe133e",
+            "id": "3a7680161e820810",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "1c3c851f4fbe133e",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
+    "デイリーノート 2026/2026.11/2026-11-28（土）.md",
     "香りを楽しむ/ダビドフ クールウォーター、ファーストインプレ@紬とのコラボ.md",
     "月の満ち欠け.md",
     "にゃおのCSSいじり.md",
@@ -222,7 +223,6 @@
     "RustDesk debian 更新編.md",
     "Song Meaning.md",
     "Syncthink同期.md",
-    "Termix アップデート手順.md",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
     "目次.base",
