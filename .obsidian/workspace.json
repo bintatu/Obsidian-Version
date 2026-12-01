@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "9d6056832dde3deb",
+        "id": "ab5cb16d5a1f8ee2",
         "type": "tabs",
         "children": [
           {
-            "id": "da6b05548a406b95",
+            "id": "05d014ba626f0329",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "05d014ba626f0329",
   "lastOpenFiles": [
+    "【作業ログ】Tera TermでのSSH秘密鍵ログイン不具合と検証記録.md",
     "デイリーノート 2026/2026.12",
     "デイリーノート 2026/2026.11/2026-11-29（日）.md",
     "デイリーノート 2026/2026.11/2026-11-30（月）.md",
@@ -240,7 +241,6 @@
     "無題のファイル 5.canvas",
     "無題のファイル 3.canvas",
     "無題のファイル 2.canvas",
-    "無題のファイル 1.canvas",
-    "デイリーノート 2026/2026.09"
+    "無題のファイル 1.canvas"
   ]
 }
