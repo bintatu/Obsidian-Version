@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Open WebUI アップデート手順.md",
+                "file": "Open notebook 更新手順.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Open WebUI アップデート手順"
+              "title": "Open notebook 更新手順"
             }
           }
         ]
@@ -201,6 +201,7 @@
   },
   "active": "cf07729adbb8010e",
   "lastOpenFiles": [
+    "Open WebUI アップデート手順.md",
     "Termix アップデート手順.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "【作業ログ】Tera TermでのSSH秘密鍵ログイン不具合と検証記録.md",
@@ -213,7 +214,6 @@
     "にゃおのCSSいじり.md",
     "RustDesk サーバ再立ち上げ.md",
     "スマホリンクテスト。.md",
-    "Open WebUI アップデート手順.md",
     "M715q リバイバル計画.md",
     "Grafana.md",
     "🚨 非常時のための「鍵認証」超要点メモ.md",
