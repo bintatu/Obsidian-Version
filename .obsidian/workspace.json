@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "030400efd16a5b24",
+        "id": "60b9b857f1ff8b56",
         "type": "tabs",
         "children": [
           {
-            "id": "cf07729adbb8010e",
+            "id": "2c245077fd6d2dd9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Open notebook 更新手順.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Open notebook 更新手順"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "cf07729adbb8010e",
+  "active": "2c245077fd6d2dd9",
   "lastOpenFiles": [
+    "Open notebook 更新手順.md",
     "Open WebUI アップデート手順.md",
     "Termix アップデート手順.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
@@ -227,7 +224,6 @@
     "旅行/出羽三山神社 授与品依頼.md",
     "旅行/蛇ノ鼻 藤 見学ツアー 2027春.md",
     "Qwen 起動法.md",
-    "radio active URLリスト.md",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
     "目次.base",
