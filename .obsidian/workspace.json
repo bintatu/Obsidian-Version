@@ -11,10 +11,14 @@
             "id": "cf07729adbb8010e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Open WebUI アップデート手順.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "Open WebUI アップデート手順"
             }
           }
         ]
@@ -195,8 +199,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "cf07729adbb8010e",
   "lastOpenFiles": [
+    "Termix アップデート手順.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "【作業ログ】Tera TermでのSSH秘密鍵ログイン不具合と検証記録.md",
     "デイリーノート 2026/2026.12",
@@ -223,7 +228,6 @@
     "旅行/蛇ノ鼻 藤 見学ツアー 2027春.md",
     "Qwen 起動法.md",
     "radio active URLリスト.md",
-    "radio active 選局リスト.md",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
     "目次.base",
