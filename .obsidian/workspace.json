@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "e387a58a6f9511e3",
+        "id": "ef396aa49c331177",
         "type": "tabs",
         "children": [
           {
-            "id": "e54218f8101d6140",
+            "id": "da9983a64aed063f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-12-02（水）.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2026-12-02（水）"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,9 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "e54218f8101d6140",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
-    "2026-12-02（水）.md",
+    "デイリーノート 2026/2026.12/2026-12-02（水）.md",
     "M75q Gen2 浪漫化計画.md",
     "Open notebook 更新手順.md",
     "Open WebUI アップデート手順.md",
