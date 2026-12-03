@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ef396aa49c331177",
+        "id": "34942dc639189326",
         "type": "tabs",
         "children": [
           {
-            "id": "da9983a64aed063f",
+            "id": "655341374ec9eec4",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "655341374ec9eec4",
   "lastOpenFiles": [
+    "香りを楽しむ/気になる香り、欲しい香り.md",
     "デイリーノート 2026/2026.12/2026-12-02（水）.md",
     "M75q Gen2 浪漫化計画.md",
     "Open notebook 更新手順.md",
@@ -223,7 +224,6 @@
     "Linux コマンド 注意報.md",
     "スマホで変なのが居座ったとき@Obsidian.md",
     "旅行/出羽三山神社参拝ルート（2026・午年参拝）.md",
-    "旅行/出羽三山神社 授与品依頼.md",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
     "目次.base",
