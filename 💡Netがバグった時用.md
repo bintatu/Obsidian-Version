@@ -13,4 +13,8 @@ ipconfig /release
 ipconfig /renew
 ```
 
-ネットワークスタックリセット（ようかんりしゃけんでん
+ネットワークスタックリセット（要管理者権限・要再起動）
+```
+netsh winsock reset
+netsh int ip reset
+```
