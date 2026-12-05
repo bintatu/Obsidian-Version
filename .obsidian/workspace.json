@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "af890fa6d4885df5",
+        "id": "80f7179207ef372e",
         "type": "tabs",
         "children": [
           {
-            "id": "ea6f91996d3ca68b",
+            "id": "54ebe9389868de25",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-12-05.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2026-12-05"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,9 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "ea6f91996d3ca68b",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
-    "2026-12-05.md",
+    "デイリーノート 2026/2026.12/2026-12-04（金）.md",
     "💡Netがバグった時用.md",
     "デイリーノート 2026/2026.12/2026-12-03（木）.md",
     "香りを楽しむ/気になる香り、欲しい香り.md",
