@@ -1,0 +1,1 @@
+https://note.com/shadowgarden_org/n/nd5cbcb90b362
