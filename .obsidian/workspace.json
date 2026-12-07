@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "272b2b156fbd3631",
+        "id": "aa2cdb8b9886f40d",
         "type": "tabs",
         "children": [
           {
-            "id": "b603949821ff82c8",
+            "id": "b4e6b7d4471531ce",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "宅内通信計画.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "宅内通信計画"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,10 +195,10 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "b603949821ff82c8",
+  "active": "b4e6b7d4471531ce",
   "lastOpenFiles": [
-    "FortiGate設計を体系化する ― 作業で終わらせないための入口.md",
     "宅内通信計画.md",
+    "FortiGate設計を体系化する ― 作業で終わらせないための入口.md",
     "デイリーノート 2026/2026.12/2026-12-06（日）.md",
     "デイリーノート 2026/2026.12/2026-12-05（土）.md",
     "香りを楽しむ/アンクルノアール ファーストインプレッション.md",
