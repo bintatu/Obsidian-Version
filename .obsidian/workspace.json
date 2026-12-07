@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "ed614b1df94127e7",
+        "id": "0e1a4d98b7190331",
         "type": "tabs",
         "children": [
           {
-            "id": "43fef7ef9e4a7f7c",
+            "id": "3be6a02e30803780",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "宅内通信計画.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "宅内通信計画"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "43fef7ef9e4a7f7c",
+  "active": "3be6a02e30803780",
   "lastOpenFiles": [
+    "宅内通信計画.md",
     "デイリーノート 2026/2026.12/2026-12-06（日）.md",
     "デイリーノート 2026/2026.12/2026-12-05（土）.md",
     "香りを楽しむ/アンクルノアール ファーストインプレッション.md",
@@ -227,7 +224,6 @@
     "香りを楽しむ/ダビドフ クールウォーター、ファーストインプレ@紬とのコラボ.md",
     "月の満ち欠け.md",
     "にゃおのCSSいじり.md",
-    "RustDesk サーバ再立ち上げ.md",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
     "目次.base",
