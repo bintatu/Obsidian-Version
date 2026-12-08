@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "aa2cdb8b9886f40d",
+        "id": "5962142e788e3a04",
         "type": "tabs",
         "children": [
           {
-            "id": "b4e6b7d4471531ce",
+            "id": "b5f9a976a8ea7d90",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -79,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 294.5
+    "width": 298.5
   },
   "right": {
     "id": "6409378bd4c5d2ee",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "b4e6b7d4471531ce",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
+    "デイリーノート 2026/2026.12/2026-12-07（月）.md",
     "宅内通信計画.md",
     "FortiGate設計を体系化する ― 作業で終わらせないための入口.md",
     "デイリーノート 2026/2026.12/2026-12-06（日）.md",
@@ -223,7 +224,6 @@
     "デイリーノート 2026/2026.11/2026-11-30（月）.md",
     "デイリーノート 2026/2026.11/2026-11-28（土）.md",
     "香りを楽しむ/ダビドフ クールウォーター、ファーストインプレ@紬とのコラボ.md",
-    "月の満ち欠け.md",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
     "目次.base",
