@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f75345696d591b7c",
+        "id": "65d16ac06356ab6d",
         "type": "tabs",
         "children": [
           {
-            "id": "eb6d36bdb468c272",
+            "id": "77ced2246807e3a8",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "eb6d36bdb468c272",
+  "active": "77ced2246807e3a8",
   "lastOpenFiles": [
+    "git for Windows 更新.md",
     "香りを楽しむ/お、これは面白いお遊びだね。 --- 紬おすすめ---.md",
     "香りを楽しむ/── 香りの方向性別 ＆ 価格帯マトリクス ── かすみのおすすめ.md",
     "香りを楽しむ/気になる香り、欲しい香り.md",
@@ -223,7 +224,6 @@
     "【作業ログ】Tera TermでのSSH秘密鍵ログイン不具合と検証記録.md",
     "デイリーノート 2026/2026.12",
     "デイリーノート 2026/2026.11/2026-11-29（日）.md",
-    "デイリーノート 2026/2026.11/2026-11-30（月）.md",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
     "目次.base",
