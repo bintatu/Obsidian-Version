@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "812daf4ad77f27fb",
+        "id": "b9778899f2e3086b",
         "type": "tabs",
         "children": [
           {
-            "id": "c5dd2d2ff452a7b6",
+            "id": "f15f05ba2229fd35",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "c5dd2d2ff452a7b6",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
+    "デイリーノート 2026/2026.12/2026-12-08（火）.md",
     "RustDesk debian 更新編.md",
     "git for Windows 更新.md",
     "香りを楽しむ/お、これは面白いお遊びだね。 --- 紬おすすめ---.md",
@@ -222,7 +223,6 @@
     "Open WebUI アップデート手順.md",
     "Termix アップデート手順.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
-    "【作業ログ】Tera TermでのSSH秘密鍵ログイン不具合と検証記録.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
