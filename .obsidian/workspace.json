@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b9778899f2e3086b",
+        "id": "00061a45d13fb2bb",
         "type": "tabs",
         "children": [
           {
-            "id": "f15f05ba2229fd35",
+            "id": "0c2794f28d187f1d",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "0c2794f28d187f1d",
   "lastOpenFiles": [
+    "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "デイリーノート 2026/2026.12/2026-12-08（火）.md",
     "RustDesk debian 更新編.md",
     "git for Windows 更新.md",
@@ -222,7 +223,6 @@
     "Open notebook 更新手順.md",
     "Open WebUI アップデート手順.md",
     "Termix アップデート手順.md",
-    "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
