@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "734f02c26dd696ff",
+        "id": "f0ec97c1e359deea",
         "type": "tabs",
         "children": [
           {
-            "id": "c1ec2349623f5dac",
+            "id": "bc369637fa294aef",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "RustDesk debian 更新編.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "RustDesk debian 更新編"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,12 +195,12 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "c1ec2349623f5dac",
+  "active": "bc369637fa294aef",
   "lastOpenFiles": [
+    "RustDesk debian 更新編.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "デイリーノート 2026/2026.12/2026-12-09（水）.md",
     "デイリーノート 2026/2026.12/2026-12-08（火）.md",
-    "RustDesk debian 更新編.md",
     "git for Windows 更新.md",
     "香りを楽しむ/お、これは面白いお遊びだね。 --- 紬おすすめ---.md",
     "香りを楽しむ/── 香りの方向性別 ＆ 価格帯マトリクス ── かすみのおすすめ.md",
