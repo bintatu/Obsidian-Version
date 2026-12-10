@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "c267c6c2473cefa1",
+        "id": "734f02c26dd696ff",
         "type": "tabs",
         "children": [
           {
-            "id": "62276812858177f8",
+            "id": "c1ec2349623f5dac",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "デイリーノート 2026/2026.12/2026-12-01（火）.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2026-12-01（火）"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,10 +195,10 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "62276812858177f8",
+  "active": "c1ec2349623f5dac",
   "lastOpenFiles": [
-    "デイリーノート 2026/2026.12/2026-12-09（水）.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
+    "デイリーノート 2026/2026.12/2026-12-09（水）.md",
     "デイリーノート 2026/2026.12/2026-12-08（火）.md",
     "RustDesk debian 更新編.md",
     "git for Windows 更新.md",
