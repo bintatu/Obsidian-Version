@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f0ec97c1e359deea",
+        "id": "c744c0e3108bd755",
         "type": "tabs",
         "children": [
           {
-            "id": "bc369637fa294aef",
+            "id": "3987ae4fe902be36",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "bc369637fa294aef",
+  "active": "3987ae4fe902be36",
   "lastOpenFiles": [
+    "ルノルマンカード全36種類.md",
     "RustDesk debian 更新編.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "デイリーノート 2026/2026.12/2026-12-09（水）.md",
@@ -222,7 +223,6 @@
     "デイリーノート 2026/2026.12/2026-12-02（水）.md",
     "M75q Gen2 浪漫化計画.md",
     "Open notebook 更新手順.md",
-    "Open WebUI アップデート手順.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
