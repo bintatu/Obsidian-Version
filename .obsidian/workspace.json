@@ -11,10 +11,14 @@
             "id": "3987ae4fe902be36",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-11.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026-12-11"
             }
           }
         ]
@@ -197,6 +201,7 @@
   },
   "active": "3987ae4fe902be36",
   "lastOpenFiles": [
+    "2026-12-11.md",
     "ルノルマンカード全36種類.md",
     "RustDesk debian 更新編.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
@@ -222,7 +227,6 @@
     "香りを楽しむ/グリーンティー ミモザ ファースト・インプレッション@紬とのコラボ.md",
     "デイリーノート 2026/2026.12/2026-12-02（水）.md",
     "M75q Gen2 浪漫化計画.md",
-    "Open notebook 更新手順.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
