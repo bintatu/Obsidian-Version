@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "75f117f3f5354ac5",
+        "id": "381ab4626c8ca0cc",
         "type": "tabs",
         "children": [
           {
-            "id": "464df99896e15182",
+            "id": "3dde5d913e5ceb62",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "464df99896e15182",
+  "active": "3dde5d913e5ceb62",
   "lastOpenFiles": [
+    "デイリーノート 2026/2026.12/2026-12-04（金）.md",
     "アロマティカス家系図 2026.09版.md",
     "TM-NETWORK管理図/TM-NETWORK 管理図 変更履歴.md",
     "TM-NETWORK管理図/TM-NETWORK 配線・接続メモ.md",
@@ -222,7 +223,6 @@
     "デイリーノート 2026/2026.12/2026-12-14（月）.md",
     "Termix アップデート手順.md",
     "デイリーノート 2026/2026.12/2026-12-13（日）.md",
-    "デイリーノート 2026/2026.12/2026-12-12（土）.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
