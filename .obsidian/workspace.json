@@ -11,10 +11,14 @@
             "id": "1081075f6c4440c6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-19（土）.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026-12-19（土）"
             }
           }
         ]
@@ -197,6 +201,7 @@
   },
   "active": "1081075f6c4440c6",
   "lastOpenFiles": [
+    "2026-12-19（土）.md",
     "Tailscale アップデート.md",
     "radio active 選局リスト.md",
     "radio active URLリスト.md",
@@ -223,7 +228,6 @@
     "2026 10大パワーワード.md",
     "今日の三枚引き番外編 2026.12.16 (関アナウンサー出会運)@ルノルマン.md",
     "今日の三枚引き番外編 2026.12.16 (関アナウンサー仕事運)@アストロダイス.md",
-    "今日の三枚引き番外編 2026.12.16 (関アナウンサーの来年の運気).md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
