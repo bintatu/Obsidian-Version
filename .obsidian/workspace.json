@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "bbccd8897cda0475",
+        "id": "f8a999f5af1436f7",
         "type": "tabs",
         "children": [
           {
-            "id": "df91972f42a7d3f4",
+            "id": "7fa33298f16b6b4d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-12-21（月）.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2026-12-21（月）"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,9 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "df91972f42a7d3f4",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
-    "2026-12-21（月）.md",
+    "デイリーノート 2026/2026.12/2026-12-21（月）.md",
     "Termix アップデート手順.md",
     "Tailscale 一元管理.md",
     "デイリーノート 2026/2026.12/2026-12-02（水）.md",
