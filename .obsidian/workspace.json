@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "522ba0195a9b89b3",
+        "id": "af8d1424a0b3b2d7",
         "type": "tabs",
         "children": [
           {
-            "id": "66042834a17332d8",
+            "id": "dfbb8265e6b05a0b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "2026-12-23.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2026-12-23"
+              "title": "新規タブ"
             }
           }
         ]
@@ -199,9 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "66042834a17332d8",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
-    "2026-12-23.md",
+    "デイリーノート 2026/2026.12/2026-12-22（火）.md",
     "デイリーノート 2026/2026.12/2026-12-03（木）.md",
     "デイリーノート 2026/2026.12/2026-12-21（月）.md",
     "Termix アップデート手順.md",
