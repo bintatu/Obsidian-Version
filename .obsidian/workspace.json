@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "af8d1424a0b3b2d7",
+        "id": "5cdf3ab47dcc109f",
         "type": "tabs",
         "children": [
           {
-            "id": "dfbb8265e6b05a0b",
+            "id": "72853c5f52e13688",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -198,6 +198,7 @@
   "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
     "デイリーノート 2026/2026.12/2026-12-22（火）.md",
+    "デイリーノート 2026/2026.12/2026-12-23（水）.md",
     "デイリーノート 2026/2026.12/2026-12-03（木）.md",
     "デイリーノート 2026/2026.12/2026-12-21（月）.md",
     "Termix アップデート手順.md",
@@ -223,7 +224,6 @@
     "TM-NETWORK管理図/TM-NETWORK 端末管理台帳.md",
     "TM-NETWORK管理図/TM-NETWORK サービス台帳.md",
     "TM-NETWORK管理図/TM-NETWORK Mermaid図.md",
-    "TM-NETWORK管理図/TM-NETWORK ネットワーク図.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
