@@ -11,10 +11,14 @@
             "id": "0b2eaf6cdcdcb6f1",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-25（金）.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026-12-25（金）"
             }
           }
         ]
@@ -195,9 +199,10 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "0b2eaf6cdcdcb6f1",
   "lastOpenFiles": [
     "デイリーノート 2026/2026.12/2026-12-24（木）.md",
+    "2026-12-25（金）.md",
     "夢のハンドヘルト.md",
     "デイリーノート 2026/2026.12/2026-12-23（水）.md",
     "デイリーノート 2026/2026.12/2026-12-22（火）.md",
@@ -223,7 +228,6 @@
     "植物/アロマティカス家系図 2026.09版.md",
     "TM-NETWORK管理図/TM-NETWORK 管理図 変更履歴.md",
     "TM-NETWORK管理図/TM-NETWORK 配線・接続メモ.md",
-    "TM-NETWORK管理図/TM-NETWORK 端末管理台帳.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
