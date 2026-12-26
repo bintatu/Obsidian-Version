@@ -11,10 +11,17 @@
             "id": "55135ec7c8a703dd",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "デイリーノート 2026/2026.12/2026-12-01（火）.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026-12-01（火）"
             }
           }
         ]
@@ -195,7 +202,7 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "55135ec7c8a703dd",
   "lastOpenFiles": [
     "デイリーノート 2026/2026.12/2026-12-24（木）.md",
     "デイリーノート 2026/2026.12/2026-12-25（金）.md",
