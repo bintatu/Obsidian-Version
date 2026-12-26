@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1f0b4b500a51d5ac",
+        "id": "85ace3d14b14f916",
         "type": "tabs",
         "children": [
           {
-            "id": "55135ec7c8a703dd",
+            "id": "c0f2ea33fa4ff7f9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "デイリーノート 2026/2026.12/2026-12-01（火）.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "2026-12-01（火）"
+              "title": "新規タブ"
             }
           }
         ]
@@ -202,8 +195,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "55135ec7c8a703dd",
+  "active": "c0f2ea33fa4ff7f9",
   "lastOpenFiles": [
+    "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "デイリーノート 2026/2026.12/2026-12-24（木）.md",
     "デイリーノート 2026/2026.12/2026-12-25（金）.md",
     "夢のハンドヘルト.md",
@@ -230,7 +224,6 @@
     "デイリーノート 2026/2026.12/2026-12-04（金）.md",
     "植物/アロマティカス家系図 2026.09版.md",
     "TM-NETWORK管理図/TM-NETWORK 管理図 変更履歴.md",
-    "TM-NETWORK管理図/TM-NETWORK 配線・接続メモ.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
