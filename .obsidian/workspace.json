@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "8b70e956e967c1eb",
+        "id": "f846ca72720fe71f",
         "type": "tabs",
         "children": [
           {
-            "id": "7235ab9da7c5e967",
+            "id": "f7a1ab093bd2567f",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,7 +195,7 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "7235ab9da7c5e967",
+  "active": "5c8d09ed25a81221",
   "lastOpenFiles": [
     "ポメラDM250で遊ぼう.md",
     "デイリーノート 2026/2026.12/2026-12-27（日）.md",
