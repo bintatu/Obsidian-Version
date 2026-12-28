@@ -11,10 +11,17 @@
             "id": "cde7a73ec8f691f1",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-27（日）.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026-12-27（日）"
             }
           }
         ]
@@ -195,9 +202,10 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "cde7a73ec8f691f1",
   "lastOpenFiles": [
     "デイリーノート 2026/2026.12/2026-12-26（土）.md",
+    "2026-12-27（日）.md",
     "デイリーノート 2026/2026.12/2026-12-01（火）.md",
     "デイリーノート 2026/2026.12/2026-12-24（木）.md",
     "デイリーノート 2026/2026.12/2026-12-25（金）.md",
@@ -223,7 +231,6 @@
     "RustDesk debian 更新編.md",
     "デイリーノート 2026/2026.12/2026-12-18（金）.md",
     "デイリーノート 2026/2026.12/2026-12-04（金）.md",
-    "植物/アロマティカス家系図 2026.09版.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
