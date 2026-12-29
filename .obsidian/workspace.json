@@ -11,10 +11,17 @@
             "id": "c2ab7ae28f46f116",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "今日の三枚引き番外編 終わりと始まりスプレッド.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "今日の三枚引き番外編 終わりと始まりスプレッド"
             }
           }
         ]
@@ -195,10 +202,11 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "c2ab7ae28f46f116",
   "lastOpenFiles": [
-    "香りを楽しむ/気になる香り、欲しい香り.md",
+    "今日の三枚引き番外編 終わりと始まりスプレッド.md",
     "デイリーノート 2026/2026.12/2026-12-28（月）.md",
+    "香りを楽しむ/気になる香り、欲しい香り.md",
     "ポメラDM250で遊ぼう.md",
     "デイリーノート 2026/2026.12/2026-12-27（日）.md",
     "デイリーノート 2026/2026.12/2026-12-26（土）.md",
@@ -223,7 +231,6 @@
     "植物/ダイソーサンズベリア履歴書.md",
     "植物/ポトス家系図 2026.09版.md",
     "RustDesk サーバ再立ち上げ.md",
-    "NSSM導入(Syncthink編).md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
