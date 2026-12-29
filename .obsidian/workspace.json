@@ -11,10 +11,17 @@
             "id": "f7a1ab093bd2567f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-28（月）.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026-12-28（月）"
             }
           }
         ]
@@ -195,8 +202,10 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "f7a1ab093bd2567f",
   "lastOpenFiles": [
+    "香りを楽しむ/気になる香り、欲しい香り.md",
+    "2026-12-28（月）.md",
     "ポメラDM250で遊ぼう.md",
     "デイリーノート 2026/2026.12/2026-12-27（日）.md",
     "デイリーノート 2026/2026.12/2026-12-26（土）.md",
@@ -222,8 +231,6 @@
     "植物/ポトス家系図 2026.09版.md",
     "RustDesk サーバ再立ち上げ.md",
     "NSSM導入(Syncthink編).md",
-    "RustDesk debian 更新編.md",
-    "デイリーノート 2026/2026.12/2026-12-18（金）.md",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
     "無題のファイル.base",
