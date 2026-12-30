@@ -11,10 +11,17 @@
             "id": "2cd4348299e83bab",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "香りを楽しむ/気になる香り、欲しい香り.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "気になる香り、欲しい香り"
             }
           }
         ]
