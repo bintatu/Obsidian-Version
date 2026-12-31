@@ -11,10 +11,17 @@
             "id": "5249e50466207f92",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026 10大パワーワード.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026 10大パワーワード"
             }
           }
         ]
