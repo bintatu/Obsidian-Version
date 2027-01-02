@@ -11,10 +11,17 @@
             "id": "9b5a48cc055f0dd9",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "旅行/蛇ノ鼻 藤 見学ツアー 2027春.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "蛇ノ鼻 藤 見学ツアー 2027春"
             }
           }
         ]
@@ -195,10 +202,10 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "5c8d09ed25a81221",
+  "active": "9b5a48cc055f0dd9",
   "lastOpenFiles": [
-    "香りを楽しむ/── 香りの方向性別 ＆ 価格帯マトリクス ── かすみのおすすめ.md",
     "デイリーノート 2027/2027.01/2027-01-01（金）.md",
+    "香りを楽しむ/── 香りの方向性別 ＆ 価格帯マトリクス ── かすみのおすすめ.md",
     "デイリーノート 2027/2027.01",
     "デイリーノート 2027",
     "デイリーノート 2026/2026.12/2026-12-31（木）.md",
