@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "3c46cdef50120cba",
+        "id": "ea973353fdd61d68",
         "type": "tabs",
         "children": [
           {
-            "id": "70fc79a6c6da95ce",
+            "id": "80ca9079f4e3bdcc",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -195,7 +195,7 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "70fc79a6c6da95ce",
+  "active": "80ca9079f4e3bdcc",
   "lastOpenFiles": [
     "旅行/蛇ノ鼻 藤 見学ツアー 2027春.md",
     "デイリーノート 2027/2027.01/2027-01-01（金）.md",
