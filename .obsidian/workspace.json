@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "03818a6732d28f04",
+        "id": "7da64d47eaaa006f",
         "type": "tabs",
         "children": [
           {
-            "id": "75a4956ec48b0cee",
+            "id": "2a0a00202a124c72",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2027-01-01（金）.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2027-01-01（金）"
             }
           }
         ]
@@ -195,8 +202,12 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "75a4956ec48b0cee",
+  "active": "2a0a00202a124c72",
   "lastOpenFiles": [
+    "香りを楽しむ/── 香りの方向性別 ＆ 価格帯マトリクス ── かすみのおすすめ.md",
+    "2027-01-01（金）.md",
+    "デイリーノート 2027/2027.01",
+    "デイリーノート 2027",
     "デイリーノート 2026/2026.12/2026-12-31（木）.md",
     "2026 10大パワーワード.md",
     "デイリーノート 2026/2026.12/2026-12-30（水）.md",
@@ -221,8 +232,6 @@
     "Tailscale 一元管理.md",
     "デイリーノート 2026/2026.12/2026-12-02（水）.md",
     "デイリーノート 2026/2026.12/2026-12-19（土）.md",
-    "デイリーノート 2026/2026.12/2026-12-20（日）.md",
-    "Tailscale アップデート.md",
     "植物",
     "デイリーノート 2026/2026.12",
     "TM-NETWORK管理図/TM-NETWORK.drawio",
@@ -231,8 +240,6 @@
     "デイリーノート 2026/2026.11",
     "~syncthing~夢占い.md.tmp",
     "香りを楽しむ",
-    "旅行",
-    "デイリーノート 2026/2026.10",
     "無題のファイル 4.canvas",
     "無題のファイル.canvas",
     "無題のファイル 8.canvas",
